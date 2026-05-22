@@ -1,0 +1,6 @@
+{
+  "name": "Japanese Study",
+  "description": "Learn Japanese vocabulary, Kanji, and grammar with interactive Q&A quizzes, writing flashcards, and Gemini-powered smart assistant support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
